@@ -1,7 +1,7 @@
 # Notas de segurança
 
 ## Baixe apenas da página oficial
-Use a página de lançamentos (Releases) deste projeto no GitHub.
+Use a pasta download deste projeto: https://github.com/Kayres-Tec/enviar-ao-github/tree/main/download
 
 ## Aviso do Windows
 O instalador não tem assinatura digital (certificado pago). Por isso o Windows pode exibir "O Windows protegeu o computador". Antes de continuar, confira a soma SHA-256 do arquivo. No PowerShell, na pasta do download:

@@ -6,7 +6,7 @@ Envie arquivos e pastas a um repositório do GitHub com um clique, sem digitar c
 
 ## Baixar e instalar
 1. Instale o [Git para Windows](https://git-scm.com/download/win).
-2. Na página **Releases**, baixe `Instalar-EnviarGitHub.exe`.
+2. [**Baixe o instalador**](https://github.com/Kayres-Tec/enviar-ao-github/raw/main/download/Instalar-EnviarGitHub.exe) (e, para conferir, o [SHA256SUMS.txt](download/SHA256SUMS.txt)).
 3. Confira o arquivo como explicado nas [notas de segurança](SEGURANCA.md).
 4. Abra o instalador. Não é preciso ser administrador.
 
