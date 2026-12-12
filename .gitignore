@@ -1,2 +1,4 @@
 *.exe
 SHA256SUMS.txt
+!download/Instalar-EnviarGitHub.exe
+!download/SHA256SUMS.txt
