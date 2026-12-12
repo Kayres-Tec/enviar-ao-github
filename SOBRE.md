@@ -1,6 +1,6 @@
 # Enviar ao GitHub — Kayres-Tec & D 2026
 
-**Versão 1.0.0** para Windows 10 e 11. Gratuito e de código aberto (licença MIT).
+**Versão 1.0.1** para Windows 10 e 11. Gratuito e de código aberto (licença MIT).
 
 ## Origem e autoria
 Desenvolvido por Kayres Tecnologia & Desenvolvimento (Kayres-Tec & D) em 2026, com auxílio de inteligência artificial (Claude Code) na programação.

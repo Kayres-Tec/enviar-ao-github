@@ -1,3 +1,8 @@
+## Enviar ao GitHub 1.0.1
+
+- Corrige as instruções de download nas notas de segurança
+- Inclui barra de progresso, histórico de envios e confirmação antes de enviar
+
 ## Enviar ao GitHub 1.0.0
 
 Primeira versão pública.
